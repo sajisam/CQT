@@ -13,5 +13,11 @@ pipeline {
                 echo 'Testing Application'
             }
         }
+        
+        stage('Deploy') {
+            steps {
+                echo 'Deploying Application'
+    }
+}
     }
 }
